@@ -1,1 +1,7 @@
-an opening brace, "devDependencies" in quotes, a colon, another opening brace, "wrangler" in quotes, a colon, "latest" in quotes, and two closing braces.
+{
+  "private":true,
+  "devDependencies":{
+      "wrangler":  "latest"
+  }
+}
+  
